@@ -1,16 +1,23 @@
 export const educations = [
   {
     id: 1,
-    title: "B.E. in Information Science",
     duration: "Expected June 2027",
+    title: "B.E. in Information Science",
     institution: "BNM Institute of Technology, Bengaluru, Karnataka",
-    details: "CGPA: 8.66/10 after 7th Semester (Zero Backlogs). Relevant Coursework: DSA, OOP, DBMS, Operating Systems, Computer Networks, SQL.",
+    description: "CGPA: 8.66/10 after 7th Semester (Zero Backlogs). Relevant Coursework: DSA, OOP, DBMS, Operating Systems, Computer Networks, SQL.",
   },
   {
     id: 2,
-    title: "Class 12 (81.6%) & Class 10 (85.6%)",
-    duration: "Higher Secondary & Secondary",
+    duration: "Higher / Senior Secondary (Class 12)",
+    title: "Class 12 — Senior Secondary (81.6%)",
     institution: "D.A.V. Public School",
-    details: "Strong foundation in Mathematics, Science, and Computer Science.",
+    description: "Completed Senior Secondary education with 81.6%, focusing on Physics, Chemistry, Mathematics, and Computer Science.",
+  },
+  {
+    id: 3,
+    duration: "Secondary Education (Class 10)",
+    title: "Class 10 — Secondary (85.6%)",
+    institution: "D.A.V. Public School",
+    description: "Completed Secondary education with 85.6%, building a strong foundation in Mathematics, Science, and Computer Applications.",
   },
 ];

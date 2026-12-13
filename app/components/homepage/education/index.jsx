@@ -27,7 +27,7 @@ function Education() {
         <div className="flex  items-center">
           <span className="w-24 h-[2px] bg-[#1a1443]"></span>
           <span className="bg-[#1a1443] w-fit text-white p-2 px-5 text-xl rounded-md">
-            Educations
+            Education
           </span>
           <span className="w-24 h-[2px] bg-[#1a1443]"></span>
         </div>
@@ -70,9 +70,9 @@ function Education() {
                           <p className="text-sm sm:text-base text-[#16f2b3]/90 mb-2">
                             {education.institution}
                           </p>
-                          {education.details && (
+                          {(education.description || education.details) && (
                             <p className="text-xs sm:text-sm text-[#d3d8e8] leading-relaxed">
-                              {education.details}
+                              {education.description || education.details}
                             </p>
                           )}
                         </div>
