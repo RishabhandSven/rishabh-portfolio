@@ -64,10 +64,17 @@ function Education() {
                           <BsPersonWorkspace size={36} />
                         </div>
                         <div>
-                          <p className="text-base sm:text-xl mb-2 font-medium uppercase">
+                          <p className="text-base sm:text-xl mb-1 font-medium uppercase">
                             {education.title}
                           </p>
-                          <p className="text-sm sm:text-base">{education.institution}</p>
+                          <p className="text-sm sm:text-base text-[#16f2b3]/90 mb-2">
+                            {education.institution}
+                          </p>
+                          {education.details && (
+                            <p className="text-xs sm:text-sm text-[#d3d8e8] leading-relaxed">
+                              {education.details}
+                            </p>
+                          )}
                         </div>
                       </div>
                     </div>

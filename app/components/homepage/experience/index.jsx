@@ -60,12 +60,17 @@ function Experience() {
                           <BsPersonWorkspace size={36} />
                         </div>
                         <div>
-                          <p className="text-base sm:text-xl mb-2 font-medium uppercase">
+                          <p className="text-base sm:text-xl mb-1 font-medium uppercase">
                             {experience.title}
                           </p>
-                          <p className="text-sm sm:text-base">
+                          <p className="text-sm sm:text-base text-[#16f2b3]/90 mb-2">
                             {experience.company}
                           </p>
+                          {experience.description && (
+                            <p className="text-xs sm:text-sm text-[#d3d8e8] leading-relaxed">
+                              {experience.description}
+                            </p>
+                          )}
                         </div>
                       </div>
                     </div>

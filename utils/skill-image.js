@@ -91,6 +91,7 @@ export const skillsImage = (skill) => {
     case 'gcp':
       return gcp;
     case 'html':
+    case 'html5':
       return html;
     case 'photoshop':
       return photoshop;

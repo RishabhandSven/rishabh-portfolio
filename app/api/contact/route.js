@@ -74,26 +74,25 @@ export async function POST(request) {
     const token = process.env.TELEGRAM_BOT_TOKEN;
     const chat_id = process.env.TELEGRAM_CHAT_ID;
 
-    // Validate environment variables
-    if (!token || !chat_id) {
+    const hasTelegram = Boolean(token && chat_id);
+    const hasEmail = Boolean(process.env.EMAIL_ADDRESS && process.env.GMAIL_PASSKEY);
+
+    if (!hasTelegram && !hasEmail) {
       return NextResponse.json({
         success: false,
-        message: 'Telegram token or chat ID is missing.',
+        message: 'Contact email/Telegram environment variables are not configured.',
       }, { status: 400 });
     }
 
     const message = `New message from ${name}\n\nEmail: ${email}\n\nMessage:\n\n${userMessage}\n\n`;
 
-    // Send Telegram message
-    const telegramSuccess = await sendTelegramMessage(token, chat_id, message);
-
-    // Send email
-    const emailSuccess = await sendEmail(payload, message);
+    const telegramSuccess = hasTelegram ? await sendTelegramMessage(token, chat_id, message) : true;
+    const emailSuccess = hasEmail ? await sendEmail(payload, message) : true;
 
     if (telegramSuccess && emailSuccess) {
       return NextResponse.json({
         success: true,
-        message: 'Message and email sent successfully!',
+        message: 'Message sent successfully!',
       }, { status: 200 });
     }
 

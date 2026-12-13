@@ -1,20 +1,16 @@
 export const educations = [
   {
     id: 1,
-    title: "Bachelor Degree",
-    duration: "2020 - Present",
-    institution: "National University of Bangladesh",
+    title: "B.E. in Information Science",
+    duration: "Expected June 2027",
+    institution: "BNM Institute of Technology, Bengaluru, Karnataka",
+    details: "CGPA: 8.66/10 after 7th Semester (Zero Backlogs). Relevant Coursework: DSA, OOP, DBMS, Operating Systems, Computer Networks, SQL.",
   },
   {
     id: 2,
-    title: "Higher Secondary Certificate",
-    duration: "2018 - 2020",
-    institution: "Noakhali Islamia Kamil Madrasah",
+    title: "Class 12 (81.6%) & Class 10 (85.6%)",
+    duration: "Higher Secondary & Secondary",
+    institution: "D.A.V. Public School",
+    details: "Strong foundation in Mathematics, Science, and Computer Science.",
   },
-  {
-    id: 3,
-    title: "Secondary School Certificate",
-    duration: "2008 - 2018",
-    institution: "Baitus Saif Islamia Madrasah",
-  }
-]
+];

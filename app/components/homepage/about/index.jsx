@@ -1,10 +1,22 @@
+"use client";
 // @flow strict
 
 import { personalData } from "@/utils/data/personal-data";
 import Image from "next/image";
-
+import { useState } from "react";
 
 function AboutSection() {
+  const [isColor, setIsColor] = useState(false);
+
+  const toggleColor = () => setIsColor((prev) => !prev);
+
+  const handleKeyDown = (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      toggleColor();
+    }
+  };
+
   return (
     <div id="about" className="my-12 lg:my-16 relative">
       <div className="hidden lg:flex flex-col items-center absolute top-16 -right-8">
@@ -22,19 +34,33 @@ function AboutSection() {
             {personalData.description}
           </p>
         </div>
-        <div className="flex justify-center order-1 lg:order-2">
-          <Image
-            src={personalData.profile}
-            width={280}
-            height={280}
-            alt="Abu Said"
-            className="rounded-lg transition-all duration-1000 grayscale hover:grayscale-0 hover:scale-110 cursor-pointer"
-            style={{ width: 'auto', height: 'auto' }}
-          />
+        <div className="flex flex-col items-center justify-center order-1 lg:order-2">
+          <div
+            role="button"
+            tabIndex={0}
+            aria-pressed={isColor}
+            aria-label="Toggle profile photo between black-and-white and full color"
+            onClick={toggleColor}
+            onKeyDown={handleKeyDown}
+            className="group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#16f2b3] rounded-lg cursor-pointer"
+          >
+            <Image
+              src={personalData.profile}
+              width={280}
+              height={280}
+              alt="Rishabh Roy"
+              className={`rounded-lg object-cover object-top transition-all duration-500 cursor-pointer ${
+                isColor ? "grayscale-0" : "grayscale"
+              }`}
+            />
+          </div>
+          <span className="mt-2 text-xs text-gray-400 select-none">
+            Click to toggle color
+          </span>
         </div>
       </div>
     </div>
   );
-};
+}
 
 export default AboutSection;

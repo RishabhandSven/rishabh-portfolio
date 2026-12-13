@@ -1,52 +1,32 @@
 export const projectsData = [
-    {
-        id: 1,
-        name: 'AI Powered Financial App',
-        description: "Me and my team built an AI-powered financial mobile application. I have developed API using Express, Typescript, OpenAI, AWS, and MongoDB. Used OTP via AWS SES, Google, and Facebook for the authentication system. Built AI assistants using OpenAI's latest model and trained using our dataset. Voice messages are converted to text using AWS Transcribe. The app fetches data from Google Sheets and generates a PDF term sheet, sent via AWS SES.",
-        tools: ['Express', 'MongoDB', 'OpenAI API', 'AWS SES', 'AWS S3', 'Node Mailer', 'Joi', 'Puppeteer', 'EC2', 'PM2', 'Nginx'],
-        role: 'Backend Developer',
-        code: '',
-        demo: '',
-    },
-    {
-        id: 2,
-        name: 'Travel Agency App',
-        description: 'I have designed and developed a full-stack web app for 2Expedition, a travel agency in Armenia. I created the UI using NextJS, Typescript, MUI, TailwindCSS, Google Maps, Sun-Editor, and React Slick. The app supports multiple languages and currencies. I developed the API using NestJS, Typescript, MySQL, TypeORM, AWS, and Nodemailer. I deployed the front-end app to AWS Amplify and the back-end app to AWS EC2.',
-        tools: ['NextJS', 'Tailwind CSS', "Google Maps", "NestJS", "TypeScript", "MySQL", "AWS S3", "Sun-Editor", "Gmail Passkey"],
-        role: 'Full Stack Developer',
-        code: '',
-        demo: '',
-    },
-    {
-        id: 3,
-        name: 'AI Powered Real Estate',
-        description: 'My team built an AI-based real estate app using Replicate API and OpenAI. We used Express, Typescript, OpenAI, Replicate, Stripe, and Mongoose to develop the API. We utilized NextJS, Formik, TailwindCSS, and other npm libraries for the UI. We have trained multiple AI assistants using the latest GPT model and integrated Replicate API for image processing. We added role-based auth, subscription plans, Cron job scheduling, and payment integration with Stripe.',
-        tools: ['React', 'Bootstrap', 'SCSS', 'Stripe', 'Express', 'TypeScript', 'MongoDB', 'Azure Blob', 'OpenAI API', 'Replicate AI', 'Cronjob', 'JWT'],
-        code: '',
-        role: 'Full Stack Developer',
-        demo: '',
-    },
-    {
-        id: 4,
-        name: 'Newsroom Management',
-        description: "My team and I developed a newspaper management dashboard application called Newsroom Management. As a front-end developer, I worked on creating the dashboard using NextJS, Material UI, Redux, Calendar, and other necessary npm libraries. We used React Redux to manage the application's state and React-hook-form and Sun Editor to handle forms.",
-        tools: ['NextJS', 'Material UI', 'Redux', 'Sun Editor', "Calendar"],
-        code: '',
-        demo: '',
-        role: 'Full Stack Developer',
-    }
+  {
+    id: 1,
+    name: 'PolarOps: Polar Expedition Logistics and Asset Management System',
+    duration: 'September 2026',
+    description: 'Developed Spring Boot REST APIs (JSON) for inventory, cargo, personnel, and emergency workflows with a React and TypeScript frontend. Built offline-first client-server data sync with device UUIDs, mutation IDs, store-and-forward queues, and idempotent replay. Implemented atomic cargo receipt with Spring transactions and an immutable inventory ledger on PostgreSQL. Wrote 76 unit tests (0 failures, 0 errors); containerized with Docker Compose and an Nginx reverse proxy.',
+    tools: ['Java', 'Spring Boot', 'React', 'TypeScript', 'PostgreSQL', 'REST APIs', 'JSON', 'SQL', 'Docker', 'Nginx', 'Git'],
+    role: 'Full Stack & Backend Engineer',
+    code: '',
+    demo: 'https://polarops-frontend-57jl.onrender.com/',
+  },
+  {
+    id: 2,
+    name: 'Peer-to-Peer WebRTC Video Platform',
+    duration: 'June 2026',
+    description: 'Built a Node.js WebSocket signaling server relaying SDP offers, answers, and ICE candidates with room-based routing; containerized with Docker Compose and Nginx and deployed on Render.',
+    tools: ['Node.js', 'JavaScript', 'WebSocket', 'WebRTC', 'Docker', 'Nginx', 'Render'],
+    role: 'Backend & Real-Time Systems Developer',
+    code: '',
+    demo: 'https://webrtc-skylar.onrender.com/',
+  },
+  {
+    id: 3,
+    name: 'Vimium C – Open-Source Contribution',
+    duration: 'December 2025',
+    description: 'Debugged and unit-tested an open-source browser extension, contributing to an 85% reduction in false positives in evaluated test cases.',
+    tools: ['JavaScript', 'Unit Testing', 'Debugging', 'Git', 'GitHub'],
+    role: 'Open-Source Contributor',
+    code: 'https://github.com/RishabhandSven/vimium-c-fuzzy-search',
+    demo: '',
+  },
 ];
-
-
-// Do not remove any property.
-// Leave it blank instead as shown below
-
-// {
-//     id: 1,
-//     name: '',
-//     description: "",
-//     tools: [],
-//     role: '',
-//     code: '',
-//     demo: '',
-// },

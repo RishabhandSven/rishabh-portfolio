@@ -1,6 +1,8 @@
 // @flow strict
 
 import * as React from 'react';
+import Link from 'next/link';
+import { FaCode, FaExternalLinkAlt } from 'react-icons/fa';
 
 function ProjectCard({ project }) {
 
@@ -61,8 +63,42 @@ function ProjectCard({ project }) {
             <span className="text-cyan-400">{' ' + project.description}</span>
             <span className="text-gray-400">,</span>
           </div>
+          {project.duration && (
+            <div>
+              <span className="ml-4 lg:ml-8 mr-2 text-white">timeline:</span>
+              <span className="text-gray-400">{`'`}</span>
+              <span className="text-amber-300">{project.duration}</span>
+              <span className="text-gray-400">{`',`}</span>
+            </div>
+          )}
           <div><span className="text-gray-400">{`};`}</span></div>
         </code>
+        {(project.demo || project.code) && (
+          <div className="mt-5 flex flex-wrap items-center gap-3">
+            {project.demo && (
+              <Link
+                href={project.demo}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-pink-500 to-violet-600 px-4 py-2 text-xs font-medium uppercase tracking-wider text-white transition-opacity duration-200 hover:opacity-90"
+              >
+                <FaExternalLinkAlt size={12} />
+                <span>Live Demo</span>
+              </Link>
+            )}
+            {project.code && (
+              <Link
+                href={project.code}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-[#464c6a] bg-[#10172d] px-4 py-2 text-xs font-medium uppercase tracking-wider text-[#16f2b3] transition-colors duration-200 hover:border-[#16f2b3]"
+              >
+                <FaCode size={14} />
+                <span>View Code</span>
+              </Link>
+            )}
+          </div>
+        )}
       </div>
     </div>
   );

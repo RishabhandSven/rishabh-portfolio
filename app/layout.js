@@ -10,9 +10,9 @@ import "./css/globals.scss";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "Portfolio of Abu Said - Software Developer",
+  title: "Rishabh Roy — Software Engineer Developer",
   description:
-    "This is the portfolio of Abu Said. I am a full stack developer and a self taught developer. I love to learn new things and I am always open to collaborating with others. I am a quick learner and I am always looking for new challenges.",
+    "Portfolio of Rishabh Roy — Final-year B.E. Information Science student at BNM Institute of Technology targeting an Associate SDE role. Skilled in Java, Spring Boot, REST APIs, Python data pipelines, System Design, and Computer Networking.",
 };
 
 export default function RootLayout({ children }) {
