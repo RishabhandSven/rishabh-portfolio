@@ -8,6 +8,7 @@ function CategoryIcon({ category }) {
       return <FaCertificate className="text-[#16f2b3]" size={22} />;
     case "Publication":
       return <FaBookOpen className="text-pink-500" size={22} />;
+    case "Awards":
     case "Awards & Honors":
       return <FaAward className="text-violet-400" size={22} />;
     default:

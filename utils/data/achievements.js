@@ -3,8 +3,7 @@ export const achievementsData = [
     id: 1,
     category: 'Certifications',
     items: [
-      'IBM SkillsBuild — Generative AI & RAG Labs, AI Agents',
-      'NPTEL — Ethical Hacking, Deep Learning (Elite)',
+      'IBM SkillsBuild: Generative AI & RAG Labs, AI Agents; NPTEL: Ethical Hacking, Deep Learning (Elite)',
     ],
   },
   {
@@ -16,19 +15,16 @@ export const achievementsData = [
   },
   {
     id: 3,
-    category: 'Awards & Honors',
+    category: 'Awards',
     items: [
-      '3rd Prize, Theta Dynamics Hackathon',
-      'Vishwakarma Awards Shortlist',
-      'BNMIT Bhageerathi Rao Maanay Scholarship',
+      '3rd Prize, Theta Dynamics Hackathon; Vishwakarma Awards shortlist; BNMIT Bhageerathi Rao Maanay Scholarship.',
     ],
   },
   {
     id: 4,
     category: 'Athletics & NCC',
     items: [
-      '20 Gold, 8 Silver, 2 Bronze medals (district to national school level)',
-      'NCC National Camp Under-16 Gold',
+      '20 Gold, 8 Silver, 2 Bronze medals (district to national school level); NCC national camp Under-16 Gold.',
     ],
   },
 ];

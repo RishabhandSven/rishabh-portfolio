@@ -20,23 +20,27 @@ export const skillsData = [
 
 export const skillCategories = [
   {
-    title: 'Backend & APIs',
-    items: ['Java', 'Spring Boot', 'Node.js', 'REST APIs', 'JSON', 'WebSocket', 'WebRTC', 'Unit Testing'],
+    title: 'Languages',
+    items: ['Java', 'TypeScript', 'Python', 'JavaScript', 'SQL', 'HTML5', 'CSS'],
   },
   {
-    title: 'Data Pipelines & Databases',
-    items: ['Python', 'NumPy', 'Pandas', 'scikit-learn', 'PostgreSQL', 'SQL', 'Firebase'],
+    title: 'Backend and APIs',
+    items: ['REST APIs', 'API integration', 'JSON', 'Spring Boot', 'Node.js', 'WebSocket', 'JWT', 'Firebase Auth', 'Google SSO', 'RBAC'],
+  },
+  {
+    title: 'Data Pipelines and Databases',
+    items: ['Data pipelines', 'Web Scraping', 'Machine Learning', 'Deep Learning', 'Cloud SQL', 'Transactions', 'Schema design', 'Firestore'],
   },
   {
     title: 'Core CS',
-    items: ['DSA', 'OOP', 'System Design', 'Computer Networking', 'DBMS', 'Operating Systems', 'Debugging'],
+    items: ['OOP', 'Design principles', 'Data structures', 'Algorithms', 'Testing', 'SDLC', 'DBMS', 'OS', 'Networks'],
   },
   {
-    title: 'Cloud / DevOps',
-    items: ['GCP', 'Docker', 'Docker Compose', 'Nginx', 'Linux', 'Git', 'Render'],
+    title: 'Cloud, DevOps, and Tools',
+    items: ['Git', 'GitHub', 'Docker', 'Docker Compose', 'Nginx', 'CI/CD', 'Linux', 'GCP', 'Firebase Hosting', 'Cloud Run'],
   },
   {
     title: 'AI-Assisted Development',
-    items: ['Cursor', 'Antigravity', 'Trae', 'MCP', 'Agentic Memory', 'Generative AI & RAG'],
+    items: ['Cursor', 'Antigravity', 'Trae', 'Model Context Protocol (MCP)', 'LLMs', 'RAG', 'AI agents', 'Prompt engineering', 'Agentic SDLC', 'Internal tools', 'Skills and plugins'],
   },
 ];
