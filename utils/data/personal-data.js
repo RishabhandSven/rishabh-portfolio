@@ -11,5 +11,5 @@ export const personalData = {
   leetcode: 'https://leetcode.com/u/rishabhroy',
   medium: 'https://medium.com/@rishabh.roy0677',
   devUsername: "",
-  resume: "https://linkedin.com/in/rishabh-roy-bnmit"
+  resume: "https://drive.google.com/file/d/1xmLMEolAI5ZBsZ0nhMInr9E2gN7jUB73/view?usp=sharing"
 }
